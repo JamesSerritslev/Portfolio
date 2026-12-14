@@ -124,6 +124,3 @@ export const resumeSkills = [
       "REST APIs, SPA Architecture, Row-Level Security, CI/CD, Tool Calling, Technical SEO, On/Off Page SEO, Email Automation, QA Testing, OAuth 2.0",
   },
 ];
-
-export const resumeNote =
-  "In my opinion, AI has surpassed experienced programmers. It learns frameworks, recent language changes, and best practices faster than any human can. I've let go of programming by hand. Yes, AI can break code at times, humans also break code frequently. AI can fix its mistakes, so can humans. The difference is AI is much much faster. AI + a developer who knows how software works = fast and efficient development.";

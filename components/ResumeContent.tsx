@@ -10,7 +10,6 @@ import {
   resumeContact,
   resumeEducation,
   resumeExperience,
-  resumeNote,
   resumeProjects,
   resumeSkills,
   resumeSummary,
@@ -460,13 +459,6 @@ export function ResumeContent() {
             </div>
           ))}
         </dl>
-      </ResumeSection>
-
-      <ResumeSection title="Note" revealText={revealText}>
-        {revealText(
-          [resumeNote],
-          "break-words font-sans text-base leading-relaxed text-foreground sm:text-lg",
-        )}
       </ResumeSection>
 
       {animate && !showLandingSpacer ? (
